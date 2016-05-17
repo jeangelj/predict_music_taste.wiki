@@ -6,6 +6,6 @@
 
 ### 3. visualize and analyze data
 
-### 4. decide on model
+### 4. train model
 
 ### 5. test model 
