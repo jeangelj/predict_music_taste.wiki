@@ -1,1 +1,1 @@
-Home Page
+The pages on the right outline each step of the process (including the unsuccessful ones) as well as links to the code and jupyter notebooks in this repository for each step. 
