@@ -2,12 +2,12 @@
 
 ## hdf5
 
-song_id = The Echo Nest song ID, note that a song can be associated with many tracks (with very slight audio differences)  
-play_count_sum =  how many times the song was listened to
-user_id_count =  how many users listened to the song
-track_id =  unique track id
-genre_id =  genre 
-artist_familiarty =  how known the artist is
+song_id = The Echo Nest song ID, note that a song can be associated with many tracks (with very slight audio differences)    
+play_count_sum =  how many times the song was listened to  
+user_id_count =  how many users listened to the song  
+track_id =  unique track id  
+genre_id =  genre   
+artist_familiarty =  how known the artist is  
 artist_hotness =  artist popularity, returns numerical description of how hot an artist currently is
 artist_latitude =  if available, artist's geographical location's latitude 
 artist_location =  if available, artist's geographical location 
